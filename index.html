@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hyacinth Bean BD — শিম</title>
+<meta name="description" content="Offline bilingual EN/বাংলা guide to country bean / hyacinth bean (shim, Lablab purpureus) in Bangladesh: facts, varieties, planner, kitchen scaler, log and quiz.">
+<link rel="stylesheet" href="css/styles.css"></head>
+<body>
+<header><div class="wrap">
+<button id="langBtn" type="button">বাংলা</button>
+<h1 id="title">Hyacinth Bean BD — শিম</h1><p id="subtitle"></p>
+<nav id="tabs" role="tablist"></nav>
+</div></header>
+<main class="wrap">
+<section id="tab-guide" class="panel"><div id="facts" class="grid"></div></section>
+<section id="tab-varieties" class="panel" hidden>
+<div class="row"><input id="varSearch" type="search"><select id="varCat"></select><label class="chk"><input type="checkbox" id="favOnly"> <span data-i="favOnly"></span></label></div>
+<div id="varieties" class="grid"></div><p id="varEmpty" class="empty" hidden></p></section>
+<section id="tab-plan" class="panel" hidden>
+<form id="planForm" novalidate>
+<label><span data-i="area"></span><input id="area" type="number" step="any" value="100"></label>
+<label><span data-i="unit"></span><select id="unit"><option value="decimal">decimal / শতক</option><option value="acre">acre / একর</option><option value="ha">hectare / হেক্টর</option></select></label>
+<label><span data-i="priceKg"></span><input id="priceKg" type="number" step="any" placeholder="0"></label>
+<button type="submit" data-i="calc"></button><p id="planErr" class="err" role="alert"></p></form>
+<div id="planOut" class="result"></div><p class="note" data-i="planNote"></p></section>
+<section id="tab-kitchen" class="panel" hidden>
+<form id="kitchenForm" novalidate>
+<label><span data-i="grams"></span><input id="grams" type="number" step="any" value="200"></label>
+<button type="submit" data-i="calc"></button><p id="kitchenErr" class="err" role="alert"></p></form>
+<div id="kitchenOut" class="result"></div><p class="note" data-i="kitchenNote"></p></section>
+<section id="tab-log" class="panel" hidden>
+<form id="logForm" novalidate>
+<label><span data-i="date"></span><input id="logDate" type="date"></label>
+<label><span data-i="type"></span><select id="logType"></select></label>
+<label><span data-i="kg"></span><input id="logKg" type="number" step="any" placeholder="0"></label>
+<label><span data-i="tk"></span><input id="logTk" type="number" step="any" placeholder="0"></label>
+<label><span data-i="note"></span><input id="logNote" type="text" maxlength="300"></label>
+<button type="submit" data-i="add"></button><p id="logErr" class="err" role="alert"></p></form>
+<p id="logTotals" class="result"></p><ul id="logList"></ul><p id="logEmpty" class="empty" hidden></p>
+<div class="row"><button id="exportBtn" type="button" data-i="export"></button>
+<label class="fileBtn"><span data-i="import"></span><input id="importFile" type="file" accept=".json,application/json" hidden></label>
+<input id="eraseText" type="text" placeholder="DELETE"><button id="eraseBtn" type="button" data-i="erase"></button></div>
+<p id="logMsg" class="note" role="status"></p></section>
+<section id="tab-quiz" class="panel" hidden>
+<p id="quizBest" class="note"></p><div id="quizBox"></div>
+<button id="quizStart" type="button" data-i="startQuiz"></button></section>
+</main>
+<footer class="wrap"><p id="foot"></p></footer>
+<script src="js/core.js"></script><script src="js/app.js"></script>
+</body></html>
